@@ -6,25 +6,25 @@ cask "rr" do
     end
   end
 
-  version "0.29.4"
+  version "0.30.0"
 
   on_macos do
     on_arm do
-      sha256 "7efa8686b3e4e53a0afe0179d294480d6de315ded1fcd64ca9f58dbf8049efd5"
+      sha256 "d21ea2d922a0302ec0f3b172d2eb24d6156285794fdda3b0a7b5d77ac174cebd"
       url "https://github.com/rileyhilliard/rr/releases/download/v#{version}/rr_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c9963fdbdb27293ca2dfc447172b4408b7eb162dd02021342d10a853841fcc06"
+      sha256 "405257b32fbb716cc6e8eea3225e182c9001fc928c873f9d00930283b9e28d95"
       url "https://github.com/rileyhilliard/rr/releases/download/v#{version}/rr_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "684066e4732d46d8a0e4ab3a8ecd6df0ded69e621ebce628c90fde63b972aac9"
+      sha256 "3c4ebf42b26fc8889dc1a1e29e4c7f46b694cdaae47ccb5b66b63d7c3ab68bfc"
       url "https://github.com/rileyhilliard/rr/releases/download/v#{version}/rr_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "42c228ae24050aca7ac5a8f351673abf277ed8aa52c85509b8540972a544809d"
+      sha256 "5a36b27fa79d44108a5cb3a952b91d1546066bb3aad799a8feff5b32155439e1"
       url "https://github.com/rileyhilliard/rr/releases/download/v#{version}/rr_linux_amd64.tar.gz"
     end
   end
@@ -39,5 +39,5 @@ cask "rr" do
 
   binary "rr"
 
-  # No zap stanza required
+  zap :not_required
 end
